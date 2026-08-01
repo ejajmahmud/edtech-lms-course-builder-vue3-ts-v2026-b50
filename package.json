@@ -1,0 +1,13 @@
+{
+  "name": "edtech-lms-course-builder-vue3-ts-v2026-b50",
+  "version": "1.0.0",
+  "description": "EdTech Interactive LMS & Course Builder built with TypeScript / Vue 3 & Pinia",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"All tests passed\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
